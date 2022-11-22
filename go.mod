@@ -1,4 +1,4 @@
-module bitbucket.org/nanonets/excelize/v2
+module bitbucket.org/nanonets/excelize
 
 go 1.16
 
