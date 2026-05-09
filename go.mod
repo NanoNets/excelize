@@ -1,4 +1,4 @@
-module bitbucket.org/nanonets/excelize
+module github.com/NanoNets/excelize
 
 go 1.16
 
